@@ -205,3 +205,15 @@ Integraciones con Strava o Garmin, apps nativas, chat en tiempo real, notificaci
 | Generador de tipos TypeScript desde OpenAPI | Pendiente | `openapi-typescript` 7.13.0 exige TypeScript 5 y Angular 22 usa TypeScript 6; se define al implementar el primer contrato con cuerpo |
 
 Decisiones cerradas el 05/11/2026: nombre técnico `RunFitPlatform` (proyectos .NET) y `run-fit-platform` (Angular, Docker); repositorio privado `MauroPolizzi/saas-run-fit`; rama principal `master`; email con Mailpit local por ahora; revisión legal de datos de salud verificada por Mauro.
+
+## Delegación en agentes
+
+- Esta sesión orquesta: planifica, delega y decide. No leas muchos archivos ni corras suites completas acá.
+- Contexto del código → `explorer`. Backend → `backend-dev`. Frontend → `frontend-dev`.
+- Tests → `test-runner`, siempre. Migraciones → `migration-reviewer`. Endpoints, datos o salud → `security-reviewer`. Docs → `docs-keeper`.
+- Cada delegación lleva la tarea completa: objetivo, módulo, archivos conocidos y criterio de terminado.
+- Antes de un PR usá la skill `revisar-pr`.
+
+## Compact instructions
+
+Al compactar, conservá: el objetivo de la tarea, decisiones tomadas en esta sesión, archivos modificados, el último bloque RESULTADO de cada agente y lo pendiente. Descartá salidas de comandos y contenido de archivos ya leídos.
